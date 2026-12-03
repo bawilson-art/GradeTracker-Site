@@ -89,8 +89,8 @@ def index(state: State) -> Page:
         "Letter Grade: " + letter,
         "Grade Goal: " + str(state.grade_goal) + "%",
         "Number of Assignments: " + str(len(state.assignments)),
-        Button("View Grades", "view_grades"),
         Button("Add an Assignment", "add_grade"),
+        Button("View Grades", "view_grades"),
         Button("Grade Summary", "grade_summary"),
         Button("Profile", "profile"),
         Button("Help", "help")
@@ -125,7 +125,6 @@ def add_grade(state: State) -> Page:
     """Displays where to enter new assignments"""
     return Page(state, [
         Header("Add a New Assignment"),
-        "Enter the course and assignment information below.",
         "Course Name:",
         TextBox("course_name"),
         "\nAssignment Name:",
